@@ -138,7 +138,7 @@ export function Dashboard({ ctx }) {
           className="text-xl sm:text-2xl font-semibold"
           style={{ color: t.text }}
         >
-          Good morning, Alex 👋
+          Good morning, Zeph 👋
         </h2>
         <p className="text-sm mt-1" style={{ color: t.textMuted }}>
           Here is how your finances are looking today.
